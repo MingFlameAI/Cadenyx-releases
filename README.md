@@ -1,22 +1,25 @@
 # Cadenyx
 
-**Cadenyx is a Windows desktop app for musicians. Bring your song and lyrics, and Cadenyx makes two vertical 9:16 music videos on your PC: a Full Video for the whole song and a Short for sharing.**
+**Cadenyx is a Windows desktop app for musicians and AI music creators. Bring your song and exact `.txt` lyrics, and Cadenyx renders two vertical 9:16 music videos locally on your PC: a Full Video for the whole song and a Short for sharing.**
 
 This repository hosts the official Cadenyx installers and release notes.
 
 - Website: https://cadenyx.com
-- Download the latest version: https://github.com/MingFlameAI/Cadenyx-releases/releases/latest
+- Download the latest version (v1.2.0): https://github.com/MingFlameAI/Cadenyx-releases/releases/latest
 - Changelog: https://cadenyx.com/changelog/
 - FAQ: https://cadenyx.com/faq/
 - Support: support@cadenyx.com
 
-## What Cadenyx does
+## What Cadenyx 1.2 does
 
-- **Stock footage music videos**: AI plans the scenes and edits. Cadenyx finds real footage on Pixabay to match your song and syncs the lyrics.
-- **Lyric music videos**: neon lyrics light up word by word as the singer goes, over a portrait background or your own photo.
-- **Two videos for every song**: a Full Video for the whole song and a Short for TikTok, Instagram Reels and YouTube Shorts.
-- **Song credits**: show the song title, lyricist, composer and performer at the start or in a corner.
-- **Local rendering**: videos render on your own PC, and your audio stays on your computer.
+- **Stock footage music videos**: AI plans the scenes and edits. Cadenyx finds matching vertical footage on Pixabay and syncs your lyrics.
+- **Lyric music videos & full-length neon lyrics**: word-by-word neon lyrics with balanced line breaks light up as the singer goes, over built-in portrait backgrounds or your own cover photo.
+- **Two videos for every song**: a Full Video for the whole song and a 15–30s Short for TikTok, Instagram Reels, and YouTube Shorts.
+- **Pick your own Short window**: drag start/end handles, audition by ear, and re-render only the Short while keeping your original cut.
+- **Swap individual stock shots**: replace any shot after rendering without rebuilding the whole edit or losing the original version in your Library.
+- **Custom artist watermark & song credits**: add your own text or logo watermark, and show song title, lyricist, composer, and performer credits.
+- **Disk space management**: free up working footage assets in Settings or per project while keeping your finished videos.
+- **Local rendering**: videos render on your own PC, and your unreleased audio stays on your computer.
 
 ## What you need
 
@@ -33,7 +36,7 @@ Bring your own AI provider key. AI usage is billed separately at your provider's
 
 ## Price
 
-- $19.99 USD, one-time purchase, with free updates within version 1.x.
+- $19.99 USD, one-time purchase (no monthly subscription), with free updates while Cadenyx is maintained.
 - Try one complete song for free. Both trial videos carry a watermark.
 - One activation code covers one computer.
 - Buy Cadenyx at https://cadenyx.com/pricing/
@@ -50,4 +53,4 @@ Cadenyx includes FFmpeg, licensed under the GNU GPL. The complete corresponding 
 
 ## About
 
-Cadenyx is developed by Yang Mingjie, an independent songwriter. Cadenyx is an independent product and is not affiliated with Suno, Pixabay, DeepSeek or OpenAI.
+Cadenyx is developed by Yang Mingjie, an independent songwriter. Cadenyx is an independent product and is not affiliated with Suno, Pixabay, DeepSeek, or OpenAI.
